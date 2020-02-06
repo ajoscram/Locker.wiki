@@ -1,60 +1,35 @@
 
-There are three major ways you can interact with Locker (other than the command line, which will be discussed in another section):
+There are three major ways you can interact with Locker (other than the command line, which will be discussed in another page):
 
-	1) The menu at the top of the main window
-	   (the main menu).
-	2) Once a file is opened, through the menu
-	   available via right-clicking the file's
-	   space on screen
-	   (the file's context menu).
-	3) Keyboard shortcuts for the most important
-	   features.
+1. The menu at the top of the main window (the **main menu**).
+2. Once a file is opened, through the menu available via right-clicking the file's space on screen (the **file's context menu**).
+3. Keyboard shortcuts for the most important features.
 
-For the most part, if you browse through the main menu you'll get a good grasp of Locker's features.
+For the most part, if you browse through the main menu you'll get a good grasp of Locker's features. It's also worth noting that every possible keyboard shortcut is listed there, so if you're not completely new to using software feel free to browse the main menu and skip this page entirely. You're ready for Locker! If you ever need to clarify something, just come here and look it up in the list below. If you want to learn how to use Locker via the command line, read the [Command Line Usage](https://github.com/ajoscram/Locker/wiki/Command-Line-Usage) page. Thanks for downloading and using Locker! ❤️
 
-It's also worth noting that every possible keyboard shortcut is listed there, so if you're not completely new to using software feel free to browse the main menu and skip this section.
+## Features
 
-If you ever feel like you need to clarify something, just come here and look it up in the list below.
+### 1. Creating a new file
 
-What follows from this point on is a list of every feature and how to use it:
+* Main Menu: **File > New**
+* Keyboard Shortcut: **Ctrl+N**
 
-	1) CREATING A NEW FILE
+A brand new file will be opened on screen. If another file is already open, it opens a new instance of Locker with a new file in it.
 
-Main Menu:
-	File > New
+### 2. Saving a File
 
-Keyboard Shortcut:
-	Ctrl+N
+* Main Menu: **Select File > Save As**
+* Keyboard Shortcut: **Press Ctrl+S**
 
-A brand new file will be opened on screen.
+You'll be prompted for a password. Once you press "Save" you'll need to choose the directory and name of the file. Your new file will be created in the directory chosen, and encrypted with the currently selected encrypter. Remember that your selected password and encrypter must be the same when opening it later on!
 
-If another file is already open, it opens a new instance of Locker with a new file in it.
 
-	2) OPENING AN EXISTING FILE
+### 3. Opening an Existing File
 
-Main Menu:
-	File > Open
-	
-Keyboard Shortcut:
-	Ctrl+O
+* Main Menu: **File > Open**
+* Keyboard Shortcut: **Ctrl+O**
 
-You'll be prompted for a password and an encrypter. Once you press "Open" you'll need to choose the file to open.
-
-If you input the correct file, password and encrypter your file should be loaded onto Locker. If anything goes wrong, you'll be notified via an error message.
-
-If you already have another file opened then a new instance of Locker will be opened with the same file, password and encrypter you just selected.
-
-	3) SAVING A FILE
-
-Main Menu:
-Select File > Save As
-
-Keyboard Shortcut:
-Press Ctrl+S
-
-You'll be prompted for a password and an encrypter. Once you press "Save" you'll need to choose the directory and name of the file.
-
-Your new file will be created in the directory chosen. Remember that your selected password and encrypter are very important when opening it later on!
+You'll be prompted for a password. Once you press **Open** you'll need to choose the file to open. If you need to change the encrypter read [Changing Settings]() on this page. If you input the correct file, password and encrypter your file should be loaded onto Locker. If anything goes wrong, you'll be notified via an error message. If you already have another file opened then a new instance of Locker will be opened with the same file, password and encrypter you just selected.
 
 	4) CLOSING A FILE
 
