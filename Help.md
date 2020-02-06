@@ -8,4 +8,4 @@ At its core, Locker allows you to create files which store pairs of **keys** and
 
 Click on any of the other pages in the sidebar to learn more. It is recommended however to start with the [file page](https://github.com/ajoscram/Locker/wiki/File) of this wiki. There's not too much stuff there anyway, Locker is fairly straight forward if you've ever used another program.
 
-If you still have doubts after reading, feel free to contact me via email at ajoscram@gmail.com. Thanks for downloading and using Locker!
+If you still have any questions (or bug reports) after reading, feel free to contact me via email at ajoscram@gmail.com. Thanks for downloading and using Locker!
