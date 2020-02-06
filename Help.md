@@ -2,16 +2,10 @@
 
 ## Welcome to Locker!
 
-Locker is a small open source program made to make passwords easier to manage and maintain.
+Locker is a small [open source](https://github.com/ajoscram/Locker) program made to make passwords easier to manage and maintain.
 
-At its core, Locker allows you to create files which store pairs of **keys** and **values** called fields, that can be encrypted or decrypted through different encryption algorithms (called "encrypters" in this program).
+At its core, Locker allows you to create files which store pairs of **keys** and **values** that can be encrypted or decrypted through different algorithms (called **encrypters** in this program). Futhermore, it can be called from the command line to easily retrieve any field you want directly into the Windows clipboard.
 
-Futhermore, it can be called from the command line (or alternatively a batch file) to easily retrieve any field you want directly into the Windows clipboard.
+Click on any of the other pages in the sidebar to learn more. It is recommended however to start with the [file page](https://github.com/ajoscram/Locker/wiki/File) of this wiki. It's not too much stuff there anyway, Locker is fairly straight forward if you've ever used another program.
 
-Throughout these writings you'll hopefully find information to squash any doubt regarding how Locker works.
-
-Click on any of the other sections above to learn more. It is recommended to follow the section order presented (left to right) to fully understand every concept clearly.
-
-It's not too much stuff there anyway, Locker is fairly straight forward if you've ever used another program. Ever.
-
-If you still have doubts after reading, feel free to contact me via email at ajoscram@gmail.com.
+If you still have doubts after reading, feel free to contact me via email at ajoscram@gmail.com. Thanks for downloading and using Locker!
