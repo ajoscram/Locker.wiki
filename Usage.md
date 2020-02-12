@@ -74,7 +74,7 @@ Closes the file you have open on screen. If you have unsaved changes to the file
 
 * Main Menu: **Settings > Change Settings**
 
-Clicking this will display a window with adjustable settings. Remember to click on **Save Settings** when changing them. There are only three settings in Locker:
+Clicking this will display a window with adjustable settings. Remember to click on **Save Settings** to save your changes. There are only three settings in Locker:
 
 * **Language:** To change the language select the one you want from the list of available languages. Currently only English and Spanish have been added. Language changes will take effect once you save your settings.
 * **Encrypter:** This changes the encrypter used whenever a file is saved or loaded. **Make sure to select the correct one when opening and saving your files.**
