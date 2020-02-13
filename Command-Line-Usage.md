@@ -1,5 +1,5 @@
 
-The command line interface is probably the hardest topic to cover regarding Locker. It also happens to be the most rewarding.
+The command line usage is probably the hardest topic to cover regarding Locker. It also happens to be the most rewarding.
 
 But don't fret, about 30 minutes should be more than sufficient to fully grasp how it works.
 
