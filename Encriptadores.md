@@ -6,7 +6,7 @@ Una vez que haya creado y almacenado su archivo, es posible que desee abrirlo m�
 
 El encriptador **XOR** está seleccionado por defecto. Si no desea encriptar su archivo, hay un encriptador que literalmente no le hace nada. Ni idea de por qué lo usaría, pero se llama **None** en la lista de encriptadores si así lo desea.
 
-¡Y eso es todo con respecto a los encriptadores! Si desea (o le importa) saber cómo funciona cada encriptador en el programa, lea la sección **Algoritmos**, pero en general ahora (con suerte) comprende cómo funciona Locker. Si está leyendo toda la información de ayuda, continúe con la [Página de uso](https://github.com/ajoscram/Locker/wiki/Uso).
+¡Y eso es todo con respecto a los encriptadores! Si desea (o le importa) saber cómo funciona cada encriptador en el programa, lea la sección **Algoritmos**, pero en general ahora (con suerte) comprende cómo funciona Locker. Si está leyendo toda la información de ayuda, continúe con la [página de Uso](https://github.com/ajoscram/Locker/wiki/Uso).
 
 ## Algoritmos
 
