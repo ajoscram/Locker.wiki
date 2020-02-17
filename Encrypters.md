@@ -13,7 +13,7 @@ And that's it regarding encrypters! If you want (or care) to know how every encr
 For those who are interested in how the algorithms work, what follows is a list describing how every encrypter handles both encryption and decryption (feel free to skip this):
 
 ### 1. None:
-   * **Encryption**: It does nothing to your file and stores it with the structure described in the [File page](https://github.com/ajoscram/Locker/wiki/Files). Your password does not matter at all.
+   * **Encryption**: It does nothing to your file and stores it with the structure described in the [Files page](https://github.com/ajoscram/Locker/wiki/Files). Your password does not matter at all.
 	
    * **Decryption**: Again does nothing and reads the file. It's important to note checks are still needed.
 
