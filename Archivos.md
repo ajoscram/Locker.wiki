@@ -26,4 +26,4 @@ En este caso, la primera y la última línea son chequeos, y son el mismo texto 
 
 Una vez que haya creado un archivo, puede moverlo o colocarlo donde desee. Locker coloca automáticamente una extensión `.locker` en los archivos, pero puede darles cualquier extensión que desee antes de guardar.
 
-¡Eso es todo con respecto a archivos! Si está leyendo toda la información de ayuda, continúe con la [página de Encriptadores](https://github.com/ajoscram/Locker/wiki/Encrypters).
+¡Eso es todo con respecto a archivos! Si está leyendo toda la información de ayuda, continúe con la [página de Encriptadores](https://github.com/ajoscram/Locker/wiki/Encriptadores).
