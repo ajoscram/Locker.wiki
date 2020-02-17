@@ -6,7 +6,7 @@ Gmail	cute_dogs?
 Steam	cute_pug
 ```
 
-Since the line-break is needed to separate fields, **keys or values may not include the new-line character** (the one made after you press Enter on your keyboard). Also, you may have noticed there is a bunch of whitespace separating the key and value in every field. This is known as the Tab character (the one created after pressing Tab on your keyboard). **Keys must not include the Tab character** for this reason, but values on the other hand have no problem with it.
+Since the line-break is needed to separate fields, **keys or values must not include the new-line character** (the one made after you press Enter on your keyboard). Also, you may have noticed there is a bunch of whitespace separating the key and value in every field. This is known as the Tab character (the one created after pressing Tab on your keyboard). **Keys must not include the Tab character** for this reason, but values on the other hand have no problem with it.
 
 Finally, there is one last piece to a file: **checks**. Checks are a way to, well, check if when you decrypt a file you get back the file you originally created. As a user, you don't need to worry about creating a file's check, they are created automatically whenever you save a file. Our previous file with checks would look like this:
 
