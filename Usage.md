@@ -87,6 +87,6 @@ Clicking this will display a window with adjustable settings. Remember to click 
 
 This is equivalent to closing the file and then closing the application. Similarly to closing a file, if you have unsaved changes you'll be asked if you want to keep them before exiting.
 
-And that's every feature present in Locker! I hope you could find what you were looking for in this section 😄 If you have no interest in using the command line functionality, you officially know everything you need to use Locker. I, however, urge you to revisit the [Command Line Usage](https://github.com/ajoscram/Locker/wiki/Command-Line-Usage) page at some point. It makes password managing very seamless once you have everything set up.
+And that's every feature present in Locker! I hope you could find what you were looking for in this section 😄. If you have no interest in using the command line functionality, you officially know everything you need to use Locker. I, however, urge you to revisit the [Command Line Usage](https://github.com/ajoscram/Locker/wiki/Command-Line-Usage) page at some point. It makes password managing very seamless once you have everything set up.
 
-Thanks for reading!
+Thanks for reading! 🔒
