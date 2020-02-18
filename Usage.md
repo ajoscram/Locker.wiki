@@ -21,7 +21,7 @@ A brand new file will be opened on screen. If another file is already open, it o
 * Keyboard Shortcut: **Ctrl+A**
 * File's Context Menu: **Add**
 
-You'll be prompted for a new key and value. Once you're done typing press "Add" and the field's key you just added should appear on the file.
+You'll be prompted for a new key and value. Once you're done typing press **Add** and the field's key you just added should appear on the file.
 
 ### 3. Deleting a field
 
