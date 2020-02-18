@@ -61,7 +61,7 @@ Se le pedirá una contraseña. Una vez que presione **Guardar**, deberá elegir 
 * Menú principal: **Archivo > Abrir**
 * Atajo de teclado: **Ctrl + O**
 
-Se le pedirá una contraseña. Una vez que presione **Abrir**, deberá elegir el archivo para abrir. Si necesita cambiar el encriptador, lea [Cambio de ppreferencias](https://github.com/ajoscram/Locker/wiki/Uso#10-cambio-de-preferencias) en esta página. Si ingresa el archivo, la contraseña y el encriptador correctos, su archivo debe cargarse en Locker. Si algo sale mal, se le notificará a través de un mensaje de error. Si ya tiene otro archivo abierto, se abrirá una nueva instancia de Locker con el mismo archivo, contraseña y encriptador que acaba de seleccionar.
+Se le pedirá una contraseña. Una vez que presione **Abrir**, deberá elegir el archivo para abrir. Si necesita cambiar el encriptador, lea [Cambio de preferencias](https://github.com/ajoscram/Locker/wiki/Uso#10-cambio-de-preferencias) en esta página. Si ingresa el archivo, la contraseña y el encriptador correctos, su archivo debe cargarse en Locker. Si algo sale mal, se le notificará a través de un mensaje de error. Si ya tiene otro archivo abierto, se abrirá una nueva instancia de Locker con el mismo archivo, contraseña y encriptador que acaba de seleccionar.
 
 ### 9. Cerrar un archivo
 
