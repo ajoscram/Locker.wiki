@@ -23,7 +23,7 @@ C:\> locker -file
 Como probablemente podría esperar por el nombre, `-file` necesita una ruta a un archivo para funcionar. Déle la ruta al archivo Locker que creó anteriormente. Su línea de comandos debería verse así:
 
 ```
-C:\> locker -file C:\Usuarios\Yo\Documentos\file.locker
+C:\> locker -file C:\Usuarios\Yo\Documentos\archivo.locker
 ```
 
 Si la ruta contiene espacios, debe encerrarla entre comillas, como esta:
@@ -35,7 +35,7 @@ C:\> locker -file "C:\Usuarios\Yo\Documentos\Directorio con espacios\archivo con
 Si está en el mismo directorio que el archivo `.locker`, no necesita especificar la ruta, de esta manera:
 
 ```
-C:\> locker -file file.locker
+C:\> locker -file archivo.locker
 ```
 
 Ejecútelo. Si no pasó nada, entonces genial! Eso es lo que se supone que debe pasar. Todo lo que ha hecho aquí es darle a Locker la ruta de acceso a un archivo. Recuerde que los archivos deben ser descifrados para leerlos en primer lugar, por lo que Locker no tiene más opción que no hacer nada ya que le ha dado información incompleta.
@@ -45,7 +45,7 @@ Para el descifrado se usa el argumento `-decrypt`. A diferencia de `-file`,` -de
 Así que continúe y agregue el argumento `-decrypt` a su línea de comando con los argumentos que necesita. Actualmente debería verse más o menos así:
 
 ```
-C:\> locker -file file.locker -decrypt my_password xor
+C:\> locker -file archivo.locker -decrypt mi_contrasena xor
 ```
 
 Si la contraseña o el nombre del encriptador tienen espacios, asegúrese de incluirlos entre comillas. Ejecute eso. Y nada de nuevo. ¡Excelente! Así es como debería funcionar (le prometo que no estamos perdiendo el tiempo). 
@@ -53,7 +53,7 @@ Si la contraseña o el nombre del encriptador tienen espacios, asegúrese de inc
 La razón por la que esta vez no pasó nada es porque Locker tomó su archivo, lo descifró y... ¿y luego qué? ¡No le dijo qué hacer con él! Ahí es donde entra en juego el último comando: `-field`. Si ha descifrado su archivo correctamente, `-field` recibe la llave de un campo que usted proporciona para obtener el valor de ese campo de su archivo y pegarlo en el portapapeles de Windows. Agregue el argumento `-field` y la clave de un campo en ese archivo. Su línea de comando debería verse así:
 
 ```
-C:\> locker -file file.locker -decrypt my_password xor -field Skype
+C:\> locker -file archivo.locker -decrypt mi_contrasena xor -field Skype
 ```
 
 Tanto las contraseñas como las llaves de campo deben usar las mismas mayúsculas que cuando las creó. Esto es por razones de seguridad. Ejecute el comando por última vez. Ahora el valor del campo que especificó debe permanecer en su portapapeles hasta que se agote el tiempo de espera. ¡Hurra! Finalmente ha obtenido un campo a través de la línea de comando en el portapapeles. Como nota al margen, aún puede hacer todo esto y llamar a `-ui`, incluso cuando faltan algunos de estos argumentos.
@@ -63,19 +63,19 @@ Lo que sigue es una lista de todas las formas posibles de iniciar Locker con el 
 * Esto abre una nueva instancia de Locker y le pide al usuario la contraseña de inmediato, no es necesario volver a seleccionar el archivo:
 
 ```
-C:\> locker -ui -file file.locker
+C:\> locker -ui -file archivo.locker
 ```
 
 * Esto abre el archivo en una nueva instancia de Locker y lo descifra de inmediato:
 
 ```
-C:\> locker -ui -file file.locker -decrypt my_password xor
+C:\> locker -ui -file archivo.locker -decrypt mi_contrasena xor
 ```
 
 * Esto hace lo mismo que antes pero copia el campo indicado en el portapapeles de inmediato:
 
 ```
-C:\> locker -ui -file file.locker -decrypt my_password xor -field Skype
+C:\> locker -ui -file archivo.locker -decrypt mi_contrasena xor -field Skype
 ```
 
 ¡Eso es todo! Ahora sabe absolutamente todo lo que necesita sobre Locker. Si alguna vez necesita un repaso de cómo usar cualquiera de estos argumentos, se enumeran por separado en [esta página](https://github.com/ajoscram/Locker/wiki/Referencia-R%C3%A1pida-a-Argumentos-de-L%C3%ADnea-de-Comandos) para referencia rápida. ¡Gracias por leer y por usar Locker ❤️!
