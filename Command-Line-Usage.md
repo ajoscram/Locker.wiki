@@ -59,7 +59,7 @@ C:\> locker -file file.locker -decrypt my_password xor -field Skype
 
 Both passwords and field keys must use the same capitalization as when you created them. This is for security reasons. Run the command one last time. Now the value of the field you specified should remain in your clipboard until it times out. Hooray! You've finally fetched a field through the command line into the clipboard. As a side-note you can still do all of this and call `-ui` on top, even when some of these arguments are missing.
 
-What follows is a list of all possible ways to start locker with the `-ui` argument using our previous example:
+What follows is a list of all possible ways to start Locker with the `-ui` argument using our previous example:
 
 * This opens a new Locker instance and asks you for decrypt info right away, no need to pick the file again:
 
