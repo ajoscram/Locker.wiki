@@ -4,7 +4,7 @@ Hay tres formas principales de interactuar con Locker (además de la línea de c
 2. Una vez que se abre un archivo, a través del menú disponible haciendo clic derecho en el espacio del archivo en la pantalla (el **menú contextual del archivo**).
 3. **Atajos de teclado** para las funciones más importantes.
 
-En general, si navega por el menú principal obtendrá una buena idea de las características de Locker. También vale la pena señalar que todos los atajos de teclado posibles se enumeran allí, por lo que si no es completamente nuevo con del software, no dude en navegar por el menú principal y omitir esta página por completo. ¡Está listo para Locker! Si alguna vez necesita aclarar algo, simplemente venga aquí y búsquelo en la lista a continuación. Si desea aprender cómo usar Locker a través de la línea de comandos, lea la página [Uso de la línea de comandos](https://github.com/ajoscram/Locker/wiki/Uso-Mediante-la-L%C3%ADnea-de-Comandos). ¡Gracias por descargar y usar Locker! ❤️
+En general, si navega por el menú principal obtendrá una buena idea de las características de Locker. También vale la pena señalar que todos los atajos de teclado posibles se enumeran allí, por lo que si no es completamente nuevo con del software, no dude en navegar por el menú principal y omitir esta página por completo. ¡Está listo para Locker! Si alguna vez necesita aclarar algo, simplemente venga aquí y búsquelo en la lista a continuación. Si desea aprender cómo usar Locker a través de la línea de comandos, lea la página [Uso Mediante la Línea de Comandos](https://github.com/ajoscram/Locker/wiki/Uso-Mediante-la-L%C3%ADnea-de-Comandos). ¡Gracias por descargar y usar Locker! ❤️
 
 ## Características
 
@@ -87,6 +87,6 @@ Al hacer clic en esto, se mostrará una ventana con configuraciones ajustables. 
 
 Esto es equivalente a cerrar el archivo y luego cerrar la aplicación. De manera similar a cerrar un archivo, si tiene cambios sin guardar, se le preguntará si desea conservarlos antes de salir.
 
-¡Y esa es cada característica presente en Locker! Espero que pueda encontrar lo que estaba buscando en esta sección 😄 Si no tiene interés en usar la funcionalidad de línea de comando, oficialmente sabe todo lo que necesita para usar Locker. Sin embargo, le insto a que vuelva a visitar la página [Uso de la línea de comandos] (https://github.com/ajoscram/Locker/wiki/Command-Line-Usage) en algún momento. Hace que la administración de contraseñas sea perfecta una vez que tiene todo configurado.
+¡Y esa es cada característica presente en Locker! Espero que pueda encontrar lo que estaba buscando en esta sección 😄 Si no tiene interés en usar la funcionalidad de línea de comando, oficialmente sabe todo lo que necesita para usar Locker. Sin embargo, le insto a que vuelva a visitar la página [Uso Mediante la Línea de Comandos](https://github.com/ajoscram/Locker/wiki/Uso-Mediante-la-L%C3%ADnea-de-Comandos) en algún momento. Hace que la administración de contraseñas sea perfecta una vez que tiene todo configurado.
 
 ¡Gracias por leer!
