@@ -1,4 +1,4 @@
-This is just the list of command line arguments for locker. If you want a more nuanced explanation of using Locker via the command line, visit [this page](https://github.com/ajoscram/Locker/wiki/Command-Line-Usage).
+This is just the list of command line arguments for Locker. If you want a more nuanced explanation of using Locker via the command line, visit [this page](https://github.com/ajoscram/Locker/wiki/Command-Line-Usage).
 
 **1. `-ui`**
 	
