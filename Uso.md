@@ -87,6 +87,6 @@ Al hacer clic en esto, se mostrará una ventana con configuraciones ajustables. 
 
 Esto es equivalente a cerrar el archivo y luego cerrar la aplicación. De manera similar a cerrar un archivo, si tiene cambios sin guardar, se le preguntará si desea conservarlos antes de salir.
 
-¡Y esa es cada característica presente en Locker! Espero que pueda encontrar lo que estaba buscando en esta sección 😄 Si no tiene interés en usar la funcionalidad de línea de comando, oficialmente sabe todo lo que necesita para usar Locker. Sin embargo, le insto a que vuelva a visitar la página [Uso Mediante la Línea de Comandos](https://github.com/ajoscram/Locker/wiki/Uso-Mediante-la-L%C3%ADnea-de-Comandos) en algún momento. Hace que la administración de contraseñas sea perfecta una vez que tiene todo configurado.
+¡Y esas son todas las características presentes en Locker! Espero que pudiera encontrar lo que estaba buscando en esta sección 😄. Si no tiene interés en usar la funcionalidad de línea de comando, oficialmente sabe todo lo que necesita para usar Locker. Sin embargo, le insto a que vuelva a visitar la página [Uso Mediante la Línea de Comandos](https://github.com/ajoscram/Locker/wiki/Uso-Mediante-la-L%C3%ADnea-de-Comandos) en algún momento. Hace que la administración de contraseñas sea mucho más simple una vez que tiene todo configurado.
 
-¡Gracias por leer!
+¡Gracias por leer! 🔒
