@@ -54,14 +54,14 @@ As implied, this sorts all fields in the file alphabetically. It's important to 
 * Main Menu: **File > Save As**
 * Keyboard Shortcut: **Ctrl+S**
 
-You'll be prompted for a password. Once you press "Save" you'll need to choose the directory and name of the file. Your new file will be created in the directory chosen, and encrypted with the currently selected encrypter. Remember that your selected password and encrypter must be the same when opening it later on!
+You'll be prompted for a password. Once you press **Save** you'll need to choose the directory and name of the file. Your new file will be created in the directory chosen, and encrypted with the currently selected encrypter. Remember that your selected password and encrypter must be the same when opening it later on!
 
 ### 8. Opening an Existing File
 
 * Main Menu: **File > Open**
 * Keyboard Shortcut: **Ctrl+O**
 
-You'll be prompted for a password. Once you press **Open** you'll need to choose the file to open. If you need to change the encrypter read [Changing Settings]() on this page. If you input the correct file, password and encrypter your file should be loaded onto Locker. If anything goes wrong, you'll be notified via an error message. If you already have another file opened then a new instance of Locker will be opened with the same file, password and encrypter you just selected.
+You'll be prompted for a password. Once you press **Open** you'll need to choose the file to open. If you need to change the encrypter read [Changing Settings](https://github.com/ajoscram/Locker/wiki/Usage#10-changing-settings) on this page. If you input the correct file, password and encrypter your file should be loaded onto Locker. If anything goes wrong, you'll be notified via an error message. If you already have another file opened then a new instance of Locker will be opened with the same file, password and encrypter you just selected.
 
 ### 9. Closing a File
 
